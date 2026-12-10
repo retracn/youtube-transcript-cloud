@@ -12,7 +12,7 @@ On AWS, Google Cloud, Azure, Vercel and most other hosts, youtube-transcript-api
 ## Install
 
 ```bash
-pip install git+https://github.com/retracn/youtube-transcript-cloud
+pip install youtube-transcript-apify   # or: pip install git+https://github.com/retracn/youtube-transcript-cloud
 ```
 
 You need an Apify API token: create a [free Apify account](https://console.apify.com/sign-up), copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations) and set `APIFY_TOKEN`, or pass `YouTubeTranscriptApi(apify_token="...")`.

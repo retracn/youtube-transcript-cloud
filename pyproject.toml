@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "youtube-transcript-cloud"
+name = "youtube-transcript-apify"
 version = "0.1.0"
 description = "Drop-in replacement for youtube-transcript-api that works from cloud servers: no RequestBlocked or IpBlocked."
 readme = "README.md"
