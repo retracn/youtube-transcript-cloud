@@ -18,4 +18,4 @@ from ._errors import (
 __all__ = ["YouTubeTranscriptApi", "FetchedTranscript", "FetchedTranscriptSnippet", "Transcript", "TranscriptList",
            "CouldNotRetrieveTranscript", "InvalidVideoId", "IpBlocked", "NoTranscriptFound", "RequestBlocked",
            "TranscriptsDisabled", "VideoUnavailable", "YouTubeTranscriptApiException"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
